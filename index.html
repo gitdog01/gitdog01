@@ -1,4 +1,76 @@
-<html>
-
-  
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gitdog01 포트폴리오</title>
+  <style>
+    /* ===== 기본 스타일 ===== */
+    /* 높은 대비와 가독성을 위한 색상 */
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #222;
+    }
+    a {
+      color: #0645ad;
+    }
+    a:focus,
+    a:hover {
+      outline: 2px solid #0645ad;
+    }
+    header, main, footer {
+      max-width: 720px;
+      margin: auto;
+      padding: 1rem;
+    }
+    /* 스킵 링크 스타일 */
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .skip-link:focus {
+      left: 0;
+      top: 0;
+      width: auto;
+      height: auto;
+      padding: 0.5rem;
+      background: #000;
+      color: #fff;
+    }
+  </style>
+  <!-- JSDoc 스타일 설명 -->
+  <script>
+    /**
+     * @file 포트폴리오 정적 웹페이지
+     * @description 연락처만 제공하는 접근성 중심 단일 HTML 파일
+     * @author gitdog
+     */
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">본문으로 건너뛰기</a>
+  <header>
+    <h1>Gitdog01 포트폴리오</h1>
+  </header>
+  <main id="main">
+    <section id="contact">
+      <h2>연락처</h2>
+      <ul>
+        <li><a href="mailto:hostdog01@naver.com">hostdog01@naver.com</a></li>
+        <li><a href="https://github.com/gitdog01" rel="noopener">GitHub: gitdog01</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>© 2024 Gitdog01</p>
+  </footer>
+</body>
 </html>
